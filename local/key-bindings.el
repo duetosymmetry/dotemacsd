@@ -5,6 +5,7 @@
 ;; the mnemonic is C-x REALLY QUIT
 (bind-key "C-x r q" 'save-buffers-kill-emacs)
 (bind-key "C-x C-c" 'delete-frame)
+(bind-key "s-q" 'delete-frame)
 
 ;; (require 'expand-region)
 (bind-key "C-=" 'er/expand-region)
