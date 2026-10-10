@@ -101,8 +101,8 @@
      "http://www.physicsmatt.com/blog?format=RSS"
      "http://johncarlosbaez.wordpress.com/feed/"
      "http://feeds.aps.org/rss/recent/physics.xml"
-     "http://apod.nasa.gov/apod.rss" "http://duetosymmetry.com/feed.xml"
-     "http://tragedyseries.tumblr.com/rss" "http://pbfcomics.com/feed/feed.xml"
+     "http://duetosymmetry.com/feed.xml" "http://tragedyseries.tumblr.com/rss"
+     "http://pbfcomics.com/feed/feed.xml"
      "https://sachachua.com/blog/category/emacs-news/feed/atom/"))
  '(epg-gpg-program "gpg")
  '(ffap-require-prefix t)
