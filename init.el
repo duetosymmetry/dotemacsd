@@ -148,15 +148,16 @@
                            eldoc-box elfeed emoji-fontset expand-region flycheck
                            forge ggtags ghub git-gutter-fringe google-c-style
                            highlight-indent-guides html-to-markdown indent-bars
-                           json-mode julia-mode keycast latex-extra let-alist
-                           llama loccur lsp-julia lsp-mode lsp-pyright lsp-ui
-                           magit magit-section marginalia markdown-mode
+                           json-mode julia-mode julia-repl keycast latex-extra
+                           let-alist llama loccur lsp-julia lsp-mode lsp-pyright
+                           lsp-ui magit magit-section marginalia markdown-mode
                            markdown-mode+ multiple-cursors nyan-mode orderless
                            pcre2el projectile reveal-in-osx-finder
                            scroll-restore smooth-scroll tabbar time-zones tramp
                            tramp-rpc transient transpose-frame treepy unfill
-                           vertico visual-regexp-steroids wc-mode which-key
-                           with-editor yaml yaml-mode yasnippet zenburn-theme))
+                           uniline vertico visual-regexp-steroids wc-mode
+                           which-key with-editor yaml yaml-mode yasnippet
+                           zenburn-theme))
  '(package-vc-selected-packages
    '((tramp-rpc :url "https://github.com/ArthurHeymans/emacs-tramp-rpc" :lisp-dir
                 "lisp")
