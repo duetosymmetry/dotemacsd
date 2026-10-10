@@ -262,6 +262,13 @@
 (define-key projectile-mode-map (kbd "s-p") 'projectile-command-map)
 (projectile-mode +1)
 
+;; See https://github.com/minad/consult#use-package-example for suggestions
+(use-package consult
+  ;; Replace bindings. Lazily loaded by `use-package'.
+  :bind (;; M-s bindings in `search-map'
+         ("M-s g" . consult-grep)
+         ("M-s G" . consult-git-grep))
+)
 
 ;; Use default Apple font for emoji
 (set-fontset-font t 'emoji (font-spec :family "Apple Color Emoji") nil 'prepend)
