@@ -174,9 +174,10 @@ Extracts the identifier, constructs a URL of the form
     (browse-url url args)))
 
 ;; add arxiv: and arXiv: as "URLs" that can be buttonized
-(setq
- browse-url-button-regexp
- (replace-regexp-in-string "gopher" "ar[Xx]iv\\\\|gopher" browse-url-button-regexp))
+(with-eval-after-load 'browse-url
+  (setq browse-url-button-regexp
+        (replace-regexp-in-string "gopher" "ar[Xx]iv\\\\|gopher"
+                                  browse-url-button-regexp)))
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ;; Open an iTerm "here"
