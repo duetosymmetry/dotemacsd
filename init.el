@@ -271,7 +271,8 @@
 )
 
 ;; Use default Apple font for emoji
-(set-fontset-font t 'emoji (font-spec :family "Apple Color Emoji") nil 'prepend)
+(when (fboundp 'set-fontset-font)
+  (set-fontset-font t 'emoji (font-spec :family "Apple Color Emoji") nil 'prepend))
 
 ;; google-c-style
 (add-hook 'c-mode-common-hook 'google-set-c-style)
