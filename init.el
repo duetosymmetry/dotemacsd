@@ -219,6 +219,16 @@
 (add-to-list 'ffap-alist '(LaTeX-mode . ffap-latex-mode))
 (add-to-list 'ffap-string-at-point-mode-alist '(LaTeX-mode "--:\\\\$+<>@-Z_[:alpha:]~*?" "<@" "@>;.,!:"))
 
+;; Plain (non-&-aligned) indentation in math alignment environments.
+;; Keep them in the list so AUCTeX still won't fill them.
+(with-eval-after-load 'latex
+  (dolist (env '("eqnarray" "eqnarray*"
+                 "align" "align*" "aligned"
+                 "alignat" "alignat*" "alignedat"
+                 "xalignat" "xalignat*" "xxalignat"
+                 "flalign" "flalign*" "split"))
+    (setf (alist-get env LaTeX-indent-environment-list nil nil #'equal) nil)))
+
 (load-theme 'zenburn)
 
 ;; Add my keybindings
