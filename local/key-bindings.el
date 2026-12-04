@@ -47,4 +47,4 @@
   (with-temp-buffer
     (quail-select-package "TeX")
     (quail-define-rules ((append . t))
-     ("\\vec" ?⃗))))
+     ("\\ascnode" ?☊))))
